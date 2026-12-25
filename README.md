@@ -92,7 +92,7 @@ Example: `should_ThrowException_when_InsufficientFunds()`
 | AccountValidatorTest | 10 | @fast |
 | InterestCalculatorTest | 8 | @fast, @slow |
 | DataDrivenTest | 40 | @fast, @slow, @integration |
-| **TOTAL** | **92** | **0 Failures** |
+| **TOTAL** | **92 (README-reported)** | **0 failures (README-reported; not rerun in this review)** |
 
 ---
 
@@ -156,9 +156,9 @@ public class BankTestSuite { }
 | com.bank | **96%** | **87%** |
 | **Total** | **91%** | **84%** |
 
-> ✅ Target was **70%** — Achieved **91%**
+> Coverage values below are from the checked-in JaCoCo report, not a fresh test run. The README reports a 70% target and 91% line coverage.
 
-Full report available at: `target/site/jacoco/index.html`
+Full report available at: `target/site/jacoco/index.html` (generated build output is currently tracked in Git despite the `target/` ignore rule; it can become stale and should be regenerated from a clean test run before relying on it).
 
 ---
 
@@ -184,6 +184,8 @@ mvn compile exec:java -Dexec.mainClass="com.bank.ExcelDataGenerator"
 ```bash
 mvn clean test
 ```
+
+The 92-test / 0-failure summary and coverage figures shown above are README/checked-in-report values. They are not a claim that this command was run during the latest documentation review. Run the command in a clean Java 17+ / Maven environment to confirm current results.
 
 ### Generate Coverage Report
 ```bash
